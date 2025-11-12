@@ -14,3 +14,10 @@ body {
   color: black;
   margin: 0;
 }
+.intro {
+  background-color: aqua;
+  color: azure;
+  margin: 16px;
+  padding: 24px;
+  font-size: 2rem;
+}
