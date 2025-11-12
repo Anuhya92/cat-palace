@@ -1,0 +1,16 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+.header {
+  background-color: aquamarine;
+  padding: 24px;
+}
+.header_title {
+  font-size: 2rem;
+  text-align: center;
+  color: black;
+  margin: 0;
+}
